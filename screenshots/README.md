@@ -2,6 +2,14 @@
 
 **English** | [中文](README.zh-CN.md)
 
+## 2026-12-01 · P21 CAD import and display
+
+![CAD display controls at 390 pixels](p21-cad-display-mobile.png)
+
+![Linear gradient with a preserved hole](p21-cad-gradient-hole.png)
+
+[Source and evidence](../docs/updates-2026-12-01-p21-cad.md)
+
 ## 2026-11-28 · P21 DXF walls and reusable import records
 
 ![A 390 px preview with renamed layer mapping and the revised DXF unit](p21-dxf-revision-map.png)

@@ -2,6 +2,14 @@
 
 [English](README.md) | **中文**
 
+## 2026-12-01 · P21 CAD 导入与显示
+
+[源码 PR #7，待审查与合并](https://github.com/ETET114514/GewuZhizaoNew/pull/7) · [源码提交 `effe5b87f25d32b2b5d441c70920a33afc61d91f`](https://github.com/ETET114514/GewuZhizaoNew/commit/effe5b87f25d32b2b5d441c70920a33afc61d91f) · [范围、验收与截图](docs/updates-2026-12-01-p21-cad.zh-CN.md)
+
+导入 DXF，或配置本机 LibreDWG 转换器后读取 DWG。可以按顶层块选楼层、从整图总览框选范围并用已知长度校准比例。CAD 底图增加可选原色和线性渐变。
+
+发布复验通过 316 项 DXF Python、7 项 DWG 转换、1,173 项前端检查，以及 Edge 显示、裁剪和图块回归。
+
 ## 2026-11-28 · P21 DXF 建墙与导入记录复用
 
 [源码提交 3fc4085](https://github.com/ETET114514/GewuZhizaoNew/commit/3fc40856ae4d9b9a33057dc60acc6af3b4c1b838) · [源码 PR #7，待审查与合并](https://github.com/ETET114514/GewuZhizaoNew/pull/7) · [范围、验收与截图](docs/updates-2026-11-28-p21-dxf.zh-CN.md)

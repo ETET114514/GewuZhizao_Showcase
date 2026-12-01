@@ -2,6 +2,10 @@
 
 **English** | [中文](features.zh-CN.md)
 
+## 2026-12-01 · P21 CAD import and display
+
+Import DXF or read DWG through a configured local LibreDWG converter. Select a floor by top-level block, crop from the full drawing overview, and calibrate scale with a known length. CAD display adds optional original colors and linear gradient fills. [Scope and limitations](updates-2026-12-01-p21-cad.md)
+
 ## 2026-11-28 · P21 DXF walls and reusable import records
 
 Build editable orthogonal, sloped, and circular walls from selected DXF centerlines or paired outlines. Confirmed opening axes or supported symbols can bridge gaps and create editable apertures. Round-trip supported wall sections and opening properties through wall-axis DXF. Reopen a saved import record or apply its layer settings to a revised drawing. [Scope and limits](updates-2026-11-28-p21-dxf.md)
@@ -164,7 +168,7 @@ Updated: 2026-10-31. This page separates current implementation from future plan
 | P26 presentation | Walking/guided tours, panoramas/GPano/hotspots/scenes, room/saved-view capture, project resources/explicit updates, password/expiry/revocable read-only shares and clipped audio MP4 | Local/self-hosted; public reachability needs deployment; no offline ray tracing/professional multitrack editing or certified jump passage |
 | P27 dimension intent | Interior region scans, door/window positioning, associated/fixed dimensions, units/offsets/history/geometry and scale updates, split migration | Structure/region reference distances, not finish-surface certified construction sets |
 | P28 basic quantities/quotes | Floors/wall references/cabinet projection or rectangular-board area/items; rates/loss/inclusion/totals and CSV | Complex boards pause area pricing; no procurement nesting/hardware/formal contracts |
-| P21 local CAD/templates | Seven skeletons/personal reuse, CAD reference display, confirmed centerline/boundary walls, opening symbols and room-name text; shared 3D/history/persistence | Candidates need review; complete CAD, DWG, arbitrary symbols and independent real-data generalization are open |
+| P21 local CAD/templates | Seven skeletons/personal reuse, CAD reference display, confirmed centerline/boundary walls, opening symbols and room-name text; shared 3D/history/persistence | Candidates need review; local DWG uses LibreDWG. Dynamic blocks, external references and broader real-data validation remain open |
 | P31 correction/evaluation | Corrected image copies, line proposals, local OCR/confirmed names, complete rectangle/polygon annotations and grouped whole-image evaluation CLI | Does not transform existing project objects; synthetic evidence validates tools, not independent real-world accuracy |
 | P30 complete-plan assistance | Usage/reports/snapshots, existing-furniture plans/atomic apply; bounded walking/fixed-pose carrying search followed by continuous checks, authored paths, opening intervals and operation zones | Finite search/current envelopes; no automatic new models, turning/lifting/tilting, global-optimum or product-specific ergonomics guarantee |
 | Independent scale references | Up to 10 known-length references, tolerance/deviation and explicit recalibration with history/persistence | Does not correct stretched/perspective images |

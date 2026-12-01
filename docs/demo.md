@@ -2,6 +2,10 @@
 
 **English** | [中文](demo.zh-CN.md)
 
+## 2026-12-01 · P21 CAD import and display
+
+Open My Projects → CAD Reference, then select units and layers. Scope multi-floor files to relevant top-level blocks or crop from the overview. Enable fills and original CAD colors to see the display options and download the preview. [Steps and screenshots](updates-2026-12-01-p21-cad.md)
+
 ## 2026-11-28 · P21 DXF walls and reusable import records
 
 Open **My Projects → DXF** and select wall centerlines or paired outlines. Enable the corresponding wall geometry and assign the opening layers. Preview and confirm the walls, gap bridges, and openings. Download the import record. On a revised DXF, map the renamed layers, verify the units and crop, then confirm the new candidates. [Scope and screenshots](updates-2026-11-28-p21-dxf.md)

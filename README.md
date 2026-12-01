@@ -2,6 +2,14 @@
 
 **English** | [中文](README.zh-CN.md)
 
+## 2026-12-01 · P21 CAD import and display
+
+[Source PR #7, awaiting review and merge](https://github.com/ETET114514/GewuZhizaoNew/pull/7) · [Source commit `effe5b87f25d32b2b5d441c70920a33afc61d91f`](https://github.com/ETET114514/GewuZhizaoNew/commit/effe5b87f25d32b2b5d441c70920a33afc61d91f) · [Scope, evidence, and screenshots](docs/updates-2026-12-01-p21-cad.md)
+
+Import DXF or read DWG through a configured local LibreDWG converter. Select a floor by top-level block, crop from the full drawing overview, and calibrate scale with a known length. CAD display adds optional original colors and linear gradient fills.
+
+Publishing checks passed 316 DXF Python tests, 7 DWG conversion tests, 1,173 frontend tests, and Edge display, crop, and block regressions.
+
 ## 2026-11-28 · P21 DXF walls and reusable import records
 
 [Source commit 3fc4085](https://github.com/ETET114514/GewuZhizaoNew/commit/3fc40856ae4d9b9a33057dc60acc6af3b4c1b838) · [Source PR #7, awaiting review and merge](https://github.com/ETET114514/GewuZhizaoNew/pull/7) · [Scope, evidence, and screenshots](docs/updates-2026-11-28-p21-dxf.md)

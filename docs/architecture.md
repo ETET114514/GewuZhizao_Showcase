@@ -2,6 +2,10 @@
 
 **English** | [中文](architecture.zh-CN.md)
 
+## 2026-12-01 · P21 CAD import and display
+
+DWG passes through a local converter into the shared DXF reader. Import records keep the source and conversion hashes. Reference graphics use a common coordinate transform, and approved dimensions and furniture enter the editable project. [Workflow and source](updates-2026-12-01-p21-cad.md)
+
 ## 2026-11-28 · P21 DXF walls and reusable import records
 
 Analytic line and circle axes retain physical coordinates when clipped. Gap proposals use the section at each end and compare the real bridge footprints. Continuous wall sections stay attached to their physical stations through circle splits. The wall-axis DXF stores validated dimension and opening records. Import JSON is bound by the source SHA-256 and revalidated by a fresh preview. Revisions carry mapped layer settings and build a fresh candidate set. [Workflow and source](updates-2026-11-28-p21-dxf.md)

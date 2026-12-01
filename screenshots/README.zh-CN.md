@@ -2,6 +2,14 @@
 
 [English](README.md) | **中文**
 
+## 2026-12-01 · P21 CAD 导入与显示
+
+![390 像素布局的 CAD 显示开关](p21-cad-display-mobile.png)
+
+![保留孔洞的线性渐变](p21-cad-gradient-hole.png)
+
+[源码及验收证据](../docs/updates-2026-12-01-p21-cad.zh-CN.md)
+
 ## 2026-11-28 · P21 DXF 建墙与导入记录复用
 
 ![390 px 下为修订图映射改名层并核对单位](p21-dxf-revision-map.png)

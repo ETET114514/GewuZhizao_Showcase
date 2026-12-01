@@ -2,6 +2,10 @@
 
 **English** | [中文](NOTICE.zh-CN.md)
 
+## 2026-12-01 · P21 CAD import and display
+
+The public images are the narrow-screen Edge capture and rendered gradient from generated DXF fixtures. Autodesk sample drawings were used for local verification. [Verification scope](docs/updates-2026-12-01-p21-cad.md)
+
 ## 2026-11-28 · P21 DXF walls and reusable import records
 
 The revision map, circular-room model, and mixed-opening wall screenshots were captured in local Edge runs using generated DXF test drawings. [Scope and evidence](docs/updates-2026-11-28-p21-dxf.md)
