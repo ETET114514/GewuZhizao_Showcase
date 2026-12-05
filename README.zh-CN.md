@@ -2,9 +2,17 @@
 
 [English](README.md) | **中文**
 
+## 2026-12-06 · P21 CAD 视口、尺寸与文字
+
+[源码 PR #8，待审查合并](https://github.com/ETET114514/GewuZhizaoNew/pull/8) · [源码分支提交 `817523b0c16dfdea0f76f883efedaf8c69283cf2`](https://github.com/ETET114514/GewuZhizaoNew/commit/817523b0c16dfdea0f76f883efedaf8c69283cf2) · [范围与验收](docs/updates-2026-12-06-p21-cad.zh-CN.md)
+
+可按 CAD 命名视图或曲线布局视口裁剪图纸，套用保存的图层设置和筛选、选择动态块变体、折行多行文字，并导入更多原生 CAD 尺寸。
+
+源码验收记录了 Python 1,699 项通过、2 项跳过，前端 1,190 项和 Edge 108 项文字、显示及裁剪检查通过。
+
 ## 2026-12-01 · P21 CAD 导入与显示
 
-[源码 PR #7，待审查与合并](https://github.com/ETET114514/GewuZhizaoNew/pull/7) · [源码提交 `effe5b87f25d32b2b5d441c70920a33afc61d91f`](https://github.com/ETET114514/GewuZhizaoNew/commit/effe5b87f25d32b2b5d441c70920a33afc61d91f) · [范围、验收与截图](docs/updates-2026-12-01-p21-cad.zh-CN.md)
+[源码 PR #7，已合并](https://github.com/ETET114514/GewuZhizaoNew/pull/7) · [源码合并提交 7bf6411aca8b58eb09acd11fdde41841f146b2ac](https://github.com/ETET114514/GewuZhizaoNew/commit/7bf6411aca8b58eb09acd11fdde41841f146b2ac) · [源码提交 `effe5b87f25d32b2b5d441c70920a33afc61d91f`](https://github.com/ETET114514/GewuZhizaoNew/commit/effe5b87f25d32b2b5d441c70920a33afc61d91f) · [范围、验收与截图](docs/updates-2026-12-01-p21-cad.zh-CN.md)
 
 导入 DXF，或配置本机 LibreDWG 转换器后读取 DWG。可以按顶层块选楼层、从整图总览框选范围并用已知长度校准比例。CAD 底图增加可选原色和线性渐变。
 
@@ -12,7 +20,7 @@
 
 ## 2026-11-28 · P21 DXF 建墙与导入记录复用
 
-[源码提交 3fc4085](https://github.com/ETET114514/GewuZhizaoNew/commit/3fc40856ae4d9b9a33057dc60acc6af3b4c1b838) · [源码 PR #7，待审查与合并](https://github.com/ETET114514/GewuZhizaoNew/pull/7) · [范围、验收与截图](docs/updates-2026-11-28-p21-dxf.zh-CN.md)
+[源码提交 3fc4085](https://github.com/ETET114514/GewuZhizaoNew/commit/3fc40856ae4d9b9a33057dc60acc6af3b4c1b838) · [源码 PR #7，已合并](https://github.com/ETET114514/GewuZhizaoNew/pull/7) · [源码合并提交 7bf6411aca8b58eb09acd11fdde41841f146b2ac](https://github.com/ETET114514/GewuZhizaoNew/commit/7bf6411aca8b58eb09acd11fdde41841f146b2ac) · [范围、验收与截图](docs/updates-2026-11-28-p21-dxf.zh-CN.md)
 
 DXF 轴线和双线轮廓可建立直墙、斜墙、渐变截面墙与圆弧墙。确认后的门窗标记可补接缺口并创建可编辑门窗。同源导入记录可恢复完整预览，修订图可通过图层映射复用设置。
 

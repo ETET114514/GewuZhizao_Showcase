@@ -2,6 +2,10 @@
 
 **English** | [中文](features.zh-CN.md)
 
+## 2026-12-06 · P21 CAD views, dimensions, and text
+
+Apply named views, curved viewports, saved layer states, external LAS, and layer filters. Read saved dynamic-block geometry, wrap planar MTEXT, and extract editable radial, angular, arc-length, and ordinate dimensions. [Scope and limits](updates-2026-12-06-p21-cad.md)
+
 ## 2026-12-01 · P21 CAD import and display
 
 Import DXF or read DWG through a configured local LibreDWG converter. Select a floor by top-level block, crop from the full drawing overview, and calibrate scale with a known length. CAD display adds optional original colors and linear gradient fills. [Scope and limitations](updates-2026-12-01-p21-cad.md)

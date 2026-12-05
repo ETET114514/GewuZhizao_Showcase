@@ -2,6 +2,16 @@
 
 [English](README.md) | **中文**
 
+## 2026-12-06 · P21 CAD 视口、尺寸与文字
+
+![390 像素下的多行文字折行与房间命名选择](p21-cad-mtext-wrap.png)
+
+![390 像素下按原始名称搜索动态块变体](p21-cad-dynamic-variants.png)
+
+![390 像素下按圆形布局视口裁剪的图纸](p21-cad-curved-viewport.png)
+
+[源码与验收](../docs/updates-2026-12-06-p21-cad.zh-CN.md)
+
 ## 2026-12-01 · P21 CAD 导入与显示
 
 ![390 像素布局的 CAD 显示开关](p21-cad-display-mobile.png)

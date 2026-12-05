@@ -4,7 +4,7 @@
 
 [展示首页](../README.zh-CN.md) · [演示导览](demo.zh-CN.md) · [截图索引](../screenshots/README.zh-CN.md)
 
-[源码 PR #7，待审查与合并](https://github.com/ETET114514/GewuZhizaoNew/pull/7) · [源码提交 `3fc40856ae4d9b9a33057dc60acc6af3b4c1b838`](https://github.com/ETET114514/GewuZhizaoNew/commit/3fc40856ae4d9b9a33057dc60acc6af3b4c1b838)
+[源码 PR #7，已合并](https://github.com/ETET114514/GewuZhizaoNew/pull/7) · [源码合并提交 7bf6411aca8b58eb09acd11fdde41841f146b2ac](https://github.com/ETET114514/GewuZhizaoNew/commit/7bf6411aca8b58eb09acd11fdde41841f146b2ac) · [源码提交 `3fc40856ae4d9b9a33057dc60acc6af3b4c1b838`](https://github.com/ETET114514/GewuZhizaoNew/commit/3fc40856ae4d9b9a33057dc60acc6af3b4c1b838)
 
 ## 建墙与门窗转换
 

@@ -4,7 +4,7 @@
 
 [Showcase home](../README.md) · [Demo guide](demo.md) · [Screenshot index](../screenshots/README.md)
 
-[Source PR #7, awaiting review and merge](https://github.com/ETET114514/GewuZhizaoNew/pull/7) · [Source commit `effe5b87f25d32b2b5d441c70920a33afc61d91f`](https://github.com/ETET114514/GewuZhizaoNew/commit/effe5b87f25d32b2b5d441c70920a33afc61d91f)
+[Source PR #7, merged](https://github.com/ETET114514/GewuZhizaoNew/pull/7) · [Merged source commit 7bf6411aca8b58eb09acd11fdde41841f146b2ac](https://github.com/ETET114514/GewuZhizaoNew/commit/7bf6411aca8b58eb09acd11fdde41841f146b2ac) · [Source commit `effe5b87f25d32b2b5d441c70920a33afc61d91f`](https://github.com/ETET114514/GewuZhizaoNew/commit/effe5b87f25d32b2b5d441c70920a33afc61d91f)
 
 ## Import and model
 

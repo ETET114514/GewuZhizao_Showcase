@@ -2,6 +2,10 @@
 
 **English** | [中文](architecture.zh-CN.md)
 
+## 2026-12-06 · P21 CAD views, dimensions, and text
+
+Reference drawing and wall candidates share the viewport crop. Replay checks the source and DWG conversion fingerprints. Original records restore the exact variants, and revised drawings require a new anonymous block selection. [Workflow and source](updates-2026-12-06-p21-cad.md)
+
 ## 2026-12-01 · P21 CAD import and display
 
 DWG passes through a local converter into the shared DXF reader. Import records keep the source and conversion hashes. Reference graphics use a common coordinate transform, and approved dimensions and furniture enter the editable project. [Workflow and source](updates-2026-12-01-p21-cad.md)

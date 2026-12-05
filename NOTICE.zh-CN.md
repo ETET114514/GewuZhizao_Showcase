@@ -2,6 +2,10 @@
 
 [English](NOTICE.md) | **中文**
 
+## 2026-12-06 · P21 CAD 视口、尺寸与文字
+
+公开截图来自 Edge 对合成 DXF 样图的验收。第三方 CAD 样图用于本地验证。[验收范围](docs/updates-2026-12-06-p21-cad.zh-CN.md)
+
 ## 2026-12-01 · P21 CAD 导入与显示
 
 公开图片来自自建 DXF 验收样图，分别为 Edge 窄屏截图和实际生成的渐变预览。Autodesk 样图仅用于本机验证。 [验证范围](docs/updates-2026-12-01-p21-cad.zh-CN.md)

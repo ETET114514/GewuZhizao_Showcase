@@ -2,6 +2,16 @@
 
 **English** | [中文](README.zh-CN.md)
 
+## 2026-12-06 · P21 CAD views, dimensions, and text
+
+![Wrapped notes and room-name selection at 390 pixels](p21-cad-mtext-wrap.png)
+
+![Saved dynamic-block variants found by original name at 390 pixels](p21-cad-dynamic-variants.png)
+
+![A drawing clipped to a circular layout viewport at 390 pixels](p21-cad-curved-viewport.png)
+
+[Source and verification](../docs/updates-2026-12-06-p21-cad.md)
+
 ## 2026-12-01 · P21 CAD import and display
 
 ![CAD display controls at 390 pixels](p21-cad-display-mobile.png)

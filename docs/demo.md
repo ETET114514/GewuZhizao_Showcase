@@ -2,6 +2,10 @@
 
 **English** | [中文](demo.zh-CN.md)
 
+## 2026-12-06 · P21 CAD views, dimensions, and text
+
+Open **My Projects → CAD Reference**. Apply a saved view, crop inside its boundary, and enable **Show TEXT / MTEXT** to preview wrapped notes. Search for dynamic blocks by their original name, check variants, then download the import record. [Steps and screenshots](updates-2026-12-06-p21-cad.md)
+
 ## 2026-12-01 · P21 CAD import and display
 
 Open My Projects → CAD Reference, then select units and layers. Scope multi-floor files to relevant top-level blocks or crop from the overview. Enable fills and original CAD colors to see the display options and download the preview. [Steps and screenshots](updates-2026-12-01-p21-cad.md)
