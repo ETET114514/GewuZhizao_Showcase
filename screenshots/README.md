@@ -2,6 +2,18 @@
 
 **English** | [中文](README.zh-CN.md)
 
+## 2026-12-18 · Room boundaries and furniture clearance
+
+![Red path from the bedroom through the living room to an exterior gap](gw-rooms-check.png)
+
+![Trial closure at the bedroom entrance isolates the green area](gw-rooms-preview.png)
+
+![The second sofa is 40 mm over the available width on a 390 px screen](gw-fit-mobile.png)
+
+![The package clears the drawing but falls 20 mm short at the measured doorway](gw-route-measured.png)
+
+[Walkthrough, limits and verification](../docs/updates-2026-12-18-rooms-and-fit.md)
+
 ## 2026-12-06 · P21 CAD views, dimensions, and text
 
 ![Wrapped notes and room-name selection at 390 pixels](p21-cad-mtext-wrap.png)

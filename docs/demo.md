@@ -2,6 +2,12 @@
 
 **English** | [中文](demo.zh-CN.md)
 
+## 2026-12-18 · Room boundaries and furniture clearance
+
+Select the bedroom after automatic partitioning. Trace the path to the outside, then compare a trial closure at the bedroom entrance. In the furniture schedule, compare the sofa with its package. A measured width of 860 mm with 20 mm reserved leaves 840 mm. The 860 mm package exceeds that by 20 mm.
+
+[Walkthrough, limits and verification](updates-2026-12-18-rooms-and-fit.md)
+
 ## 2026-12-06 · P21 CAD views, dimensions, and text
 
 Open **My Projects → CAD Reference**. Apply a saved view, crop inside its boundary, and enable **Show TEXT / MTEXT** to preview wrapped notes. Search for dynamic blocks by their original name, check variants, then download the import record. [Steps and screenshots](updates-2026-12-06-p21-cad.md)

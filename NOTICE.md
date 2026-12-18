@@ -2,6 +2,12 @@
 
 **English** | [中文](NOTICE.zh-CN.md)
 
+## 2026-12-18 · Room boundaries and furniture clearance
+
+The four Edge screenshots use a synthetic floor plan and a generated furniture test project. Dimensions and product names are examples. The reference drawings used to evaluate recognition remain outside this public update.
+
+[Walkthrough, limits and verification](docs/updates-2026-12-18-rooms-and-fit.md)
+
 ## 2026-12-06 · P21 CAD views, dimensions, and text
 
 The public images are local Edge captures from generated DXF fixtures. Third-party CAD sample drawings were used in local verification. [Verification scope](docs/updates-2026-12-06-p21-cad.md)

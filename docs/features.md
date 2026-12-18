@@ -2,6 +2,12 @@
 
 **English** | [中文](features.zh-CN.md)
 
+## 2026-12-18 · Room boundaries and furniture clearance
+
+On orthogonal plans, trace a path outside or between two points, compare temporary closures and confirm one newly enclosed room. For furniture, link up to six measured clearances per candidate, preview a rectangular envelope and check a route. Automatic routing keeps the heading fixed. Lifting, tilting and stairs are outside the model.
+
+[Walkthrough, limits and verification](updates-2026-12-18-rooms-and-fit.md)
+
 ## 2026-12-06 · P21 CAD views, dimensions, and text
 
 Apply named views, curved viewports, saved layer states, external LAS, and layer filters. Read saved dynamic-block geometry, wrap planar MTEXT, and extract editable radial, angular, arc-length, and ordinate dimensions. [Scope and limits](updates-2026-12-06-p21-cad.md)

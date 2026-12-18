@@ -2,6 +2,18 @@
 
 [English](README.md) | **中文**
 
+## 2026-12-18 · 房间查漏与家具搬运净距
+
+![红线从卧室穿过客厅，通向外墙缺口](gw-rooms-check.png)
+
+![在卧室入口试封，绿色区域单独围合](gw-rooms-preview.png)
+
+![390 像素宽的试摆界面显示第二款沙发还差 40 毫米](gw-fit-mobile.png)
+
+![包装在图上可通过，按实测净宽和预留仍差 20 毫米](gw-route-measured.png)
+
+[操作示例、范围与验收](../docs/updates-2026-12-18-rooms-and-fit.zh-CN.md)
+
 ## 2026-12-06 · P21 CAD 视口、尺寸与文字
 
 ![390 像素下的多行文字折行与房间命名选择](p21-cad-mtext-wrap.png)

@@ -4,7 +4,7 @@
 
 [Showcase home](../README.md) · [Demo guide](demo.md) · [Screenshot index](../screenshots/README.md)
 
-[Source PR #8, open for review](https://github.com/ETET114514/GewuZhizaoNew/pull/8) · [Source branch commit `817523b0c16dfdea0f76f883efedaf8c69283cf2`](https://github.com/ETET114514/GewuZhizaoNew/commit/817523b0c16dfdea0f76f883efedaf8c69283cf2)
+[Source PR #8, merged](https://github.com/ETET114514/GewuZhizaoNew/pull/8) · [Merged commit `11c7105b2e4d8d05eaeddc535c2aa7fb6fd79073`](https://github.com/ETET114514/GewuZhizaoNew/commit/11c7105b2e4d8d05eaeddc535c2aa7fb6fd79073) · [Source branch commit `817523b0c16dfdea0f76f883efedaf8c69283cf2`](https://github.com/ETET114514/GewuZhizaoNew/commit/817523b0c16dfdea0f76f883efedaf8c69283cf2)
 
 ## Drawing range and layers
 

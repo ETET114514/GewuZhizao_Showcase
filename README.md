@@ -2,9 +2,20 @@
 
 **English** | [中文](README.zh-CN.md)
 
+## 2026-12-18 · Room boundaries and furniture clearance
+
+Trace why a room opens to the outside and preview the boundary before saving it. Compare sofa sizes at the same location and check whether the packaged item can pass a measured doorway.
+
+Both source changes are draft PRs awaiting review. Source links require repository access.
+
+- [Room recognition · PR #9](https://github.com/ETET114514/GewuZhizaoNew/pull/9) · [`b6ba8e0c524343b11fd5c23d608ddad9eb865733`](https://github.com/ETET114514/GewuZhizaoNew/commit/b6ba8e0c524343b11fd5c23d608ddad9eb865733)
+- [Furniture and measurements · PR #10](https://github.com/ETET114514/GewuZhizaoNew/pull/10) · [`7d6c9e3cb382a03534fb4a24290dc4919613a513`](https://github.com/ETET114514/GewuZhizaoNew/commit/7d6c9e3cb382a03534fb4a24290dc4919613a513)
+
+[Walkthrough, limits and verification](docs/updates-2026-12-18-rooms-and-fit.md)
+
 ## 2026-12-06 · P21 CAD views, dimensions, and text
 
-[Source PR #8, open for review](https://github.com/ETET114514/GewuZhizaoNew/pull/8) · [Source branch commit `817523b0c16dfdea0f76f883efedaf8c69283cf2`](https://github.com/ETET114514/GewuZhizaoNew/commit/817523b0c16dfdea0f76f883efedaf8c69283cf2) · [Scope and verification](docs/updates-2026-12-06-p21-cad.md)
+[Source PR #8, merged](https://github.com/ETET114514/GewuZhizaoNew/pull/8) · [Merged commit `11c7105b2e4d8d05eaeddc535c2aa7fb6fd79073`](https://github.com/ETET114514/GewuZhizaoNew/commit/11c7105b2e4d8d05eaeddc535c2aa7fb6fd79073) · [Source branch commit `817523b0c16dfdea0f76f883efedaf8c69283cf2`](https://github.com/ETET114514/GewuZhizaoNew/commit/817523b0c16dfdea0f76f883efedaf8c69283cf2) · [Scope and verification](docs/updates-2026-12-06-p21-cad.md)
 
 Crop CAD drawings to named views or curved layout viewports. Apply saved layer settings and filters, select saved dynamic-block variants, wrap multiline notes, and import more native CAD dimensions.
 

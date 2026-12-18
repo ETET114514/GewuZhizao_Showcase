@@ -4,7 +4,7 @@
 
 [展示首页](../README.zh-CN.md) · [演示导览](demo.zh-CN.md) · [截图索引](../screenshots/README.zh-CN.md)
 
-[源码 PR #8，待审查合并](https://github.com/ETET114514/GewuZhizaoNew/pull/8) · [源码分支提交 `817523b0c16dfdea0f76f883efedaf8c69283cf2`](https://github.com/ETET114514/GewuZhizaoNew/commit/817523b0c16dfdea0f76f883efedaf8c69283cf2)
+[源码 PR #8，已合并](https://github.com/ETET114514/GewuZhizaoNew/pull/8) · [合并提交 `11c7105b2e4d8d05eaeddc535c2aa7fb6fd79073`](https://github.com/ETET114514/GewuZhizaoNew/commit/11c7105b2e4d8d05eaeddc535c2aa7fb6fd79073) · [源码分支提交 `817523b0c16dfdea0f76f883efedaf8c69283cf2`](https://github.com/ETET114514/GewuZhizaoNew/commit/817523b0c16dfdea0f76f883efedaf8c69283cf2)
 
 ## 图纸范围与图层
 

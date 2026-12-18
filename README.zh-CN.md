@@ -2,9 +2,20 @@
 
 [English](README.md) | **中文**
 
+## 2026-12-18 · 房间查漏与家具搬运净距
+
+顺着路径查明房间为什么没有围合，预览边界后再决定是否添加。也可以在同一位置比较多款沙发，并按实测门洞净宽核对包装能否通过。
+
+两项源码改动均为待审查的草稿 PR，尚未合并。源码链接需要仓库访问权限。
+
+- [房间识别 · PR #9](https://github.com/ETET114514/GewuZhizaoNew/pull/9) · [`b6ba8e0c524343b11fd5c23d608ddad9eb865733`](https://github.com/ETET114514/GewuZhizaoNew/commit/b6ba8e0c524343b11fd5c23d608ddad9eb865733)
+- [家具与复尺 · PR #10](https://github.com/ETET114514/GewuZhizaoNew/pull/10) · [`7d6c9e3cb382a03534fb4a24290dc4919613a513`](https://github.com/ETET114514/GewuZhizaoNew/commit/7d6c9e3cb382a03534fb4a24290dc4919613a513)
+
+[操作示例、范围与验收](docs/updates-2026-12-18-rooms-and-fit.zh-CN.md)
+
 ## 2026-12-06 · P21 CAD 视口、尺寸与文字
 
-[源码 PR #8，待审查合并](https://github.com/ETET114514/GewuZhizaoNew/pull/8) · [源码分支提交 `817523b0c16dfdea0f76f883efedaf8c69283cf2`](https://github.com/ETET114514/GewuZhizaoNew/commit/817523b0c16dfdea0f76f883efedaf8c69283cf2) · [范围与验收](docs/updates-2026-12-06-p21-cad.zh-CN.md)
+[源码 PR #8，已合并](https://github.com/ETET114514/GewuZhizaoNew/pull/8) · [合并提交 `11c7105b2e4d8d05eaeddc535c2aa7fb6fd79073`](https://github.com/ETET114514/GewuZhizaoNew/commit/11c7105b2e4d8d05eaeddc535c2aa7fb6fd79073) · [源码分支提交 `817523b0c16dfdea0f76f883efedaf8c69283cf2`](https://github.com/ETET114514/GewuZhizaoNew/commit/817523b0c16dfdea0f76f883efedaf8c69283cf2) · [范围与验收](docs/updates-2026-12-06-p21-cad.zh-CN.md)
 
 可按 CAD 命名视图或曲线布局视口裁剪图纸，套用保存的图层设置和筛选、选择动态块变体、折行多行文字，并导入更多原生 CAD 尺寸。
 

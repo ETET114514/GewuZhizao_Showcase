@@ -2,6 +2,12 @@
 
 **English** | [中文](architecture.zh-CN.md)
 
+## 2026-12-18 · Room boundaries and furniture clearance
+
+The browser previews closures on a grid. On confirmation the server recomputes the selected polygon and checks overlap before adding it to project history. Measurements and product candidates persist with the project. Workers check placement and travel in temporary previews.
+
+[Walkthrough, limits and verification](updates-2026-12-18-rooms-and-fit.md)
+
 ## 2026-12-06 · P21 CAD views, dimensions, and text
 
 Reference drawing and wall candidates share the viewport crop. Replay checks the source and DWG conversion fingerprints. Original records restore the exact variants, and revised drawings require a new anonymous block selection. [Workflow and source](updates-2026-12-06-p21-cad.md)
