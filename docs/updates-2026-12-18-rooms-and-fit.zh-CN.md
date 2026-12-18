@@ -4,10 +4,10 @@
 
 [展示首页](../README.zh-CN.md) · [截图索引](../screenshots/README.zh-CN.md)
 
-两项源码改动均为待审查的草稿 PR，尚未合并。源码链接需要仓库访问权限。
+两项改动均已合入源码仓的 `main` 分支。源码链接需要仓库访问权限。
 
-- [房间识别 · PR #9](https://github.com/ETET114514/GewuZhizaoNew/pull/9) · [`b6ba8e0c524343b11fd5c23d608ddad9eb865733`](https://github.com/ETET114514/GewuZhizaoNew/commit/b6ba8e0c524343b11fd5c23d608ddad9eb865733)
-- [家具与复尺 · PR #10](https://github.com/ETET114514/GewuZhizaoNew/pull/10) · [`7d6c9e3cb382a03534fb4a24290dc4919613a513`](https://github.com/ETET114514/GewuZhizaoNew/commit/7d6c9e3cb382a03534fb4a24290dc4919613a513)
+- [房间识别 · PR #9](https://github.com/ETET114514/GewuZhizaoNew/pull/9) · [合并提交 `167b166f2b433137694f757b222fe6b67e22fff5`](https://github.com/ETET114514/GewuZhizaoNew/commit/167b166f2b433137694f757b222fe6b67e22fff5)
+- [家具与复尺 · PR #10](https://github.com/ETET114514/GewuZhizaoNew/pull/10) · [合并提交 `068d9d39c302b03a64834dcba2aaf41d989314a4`](https://github.com/ETET114514/GewuZhizaoNew/commit/068d9d39c302b03a64834dcba2aaf41d989314a4)
 
 ## 卧室为什么通向图外？
 
