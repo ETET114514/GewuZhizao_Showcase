@@ -2,6 +2,12 @@
 
 **English** | [中文](NOTICE.zh-CN.md)
 
+## 2026-12-23 · Door and window recognition
+
+The Edge capture shows only the review controls. Opening IDs and widths illustrate one test run. The underlying drawings and project files are excluded from this public update.
+
+[Walkthrough, limits and verification](docs/updates-2026-12-23-openings.md)
+
 ## 2026-12-18 · Room boundaries and furniture clearance
 
 The four Edge screenshots use a synthetic floor plan and a generated furniture test project. Dimensions and product names are examples. The reference drawings used to evaluate recognition remain outside this public update.

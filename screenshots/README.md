@@ -2,6 +2,12 @@
 
 **English** | [中文](README.zh-CN.md)
 
+## 2026-12-23 · Door and window recognition
+
+![Review panel with three balcony edges, two sliding door widths and a swing direction check](gw-opening-review.png)
+
+[Walkthrough, limits and verification](../docs/updates-2026-12-23-openings.md)
+
 ## 2026-12-18 · Room boundaries and furniture clearance
 
 ![Red path from the bedroom through the living room to an exterior gap](gw-rooms-check.png)

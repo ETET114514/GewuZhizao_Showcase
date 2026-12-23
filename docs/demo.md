@@ -2,6 +2,12 @@
 
 **English** | [中文](demo.zh-CN.md)
 
+## 2026-12-23 · Door and window recognition
+
+After automatic partitioning, select a sliding door in the room panel. Check the active panel and track. Calibrate against a known length before editing the width. In the gap finder, scan for unclosed rooms and compare trial outlines before adding a room.
+
+[Walkthrough, limits and verification](updates-2026-12-23-openings.md)
+
 ## 2026-12-18 · Room boundaries and furniture clearance
 
 Select the bedroom after automatic partitioning. Trace the path to the outside, then compare a trial closure at the bedroom entrance. In the furniture schedule, compare the sofa with its package. A measured width of 860 mm with 20 mm reserved leaves 840 mm. The 860 mm package exceeds that by 20 mm.

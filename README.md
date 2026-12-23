@@ -2,6 +2,14 @@
 
 **English** | [中文](README.zh-CN.md)
 
+## 2026-12-23 · Door and window recognition
+
+Check a suspected window, sliding door or balcony edge directly from the room list. The plan stays unchanged while you inspect the opening.
+
+[Source PR #11](https://github.com/ETET114514/GewuZhizaoNew/pull/11) is awaiting review. [Branch commit `4b49027569375f3a29a8224d68ab94ed8ddf4924`](https://github.com/ETET114514/GewuZhizaoNew/commit/4b49027569375f3a29a8224d68ab94ed8ddf4924) · Source access required.
+
+[Walkthrough, limits and verification](docs/updates-2026-12-23-openings.md)
+
 ## 2026-12-18 · Room boundaries and furniture clearance
 
 Trace why a room opens to the outside and preview the boundary before saving it. Compare sofa sizes at the same location and check whether the packaged item can pass a measured doorway.

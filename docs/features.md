@@ -2,6 +2,12 @@
 
 **English** | [中文](features.zh-CN.md)
 
+## 2026-12-23 · Door and window recognition
+
+The recognizer follows offset sliding tracks and preserves short wall sections beside openings. Review prompts flag possible equipment frames, unsupported windows and ambiguous balcony edges. The moving panel and clear width still need confirmation.
+
+[Walkthrough, limits and verification](updates-2026-12-23-openings.md)
+
 ## 2026-12-18 · Room boundaries and furniture clearance
 
 On orthogonal plans, trace a path outside or between two points, compare temporary closures and confirm one newly enclosed room. For furniture, link up to six measured clearances per candidate, preview a rectangular envelope and check a route. Automatic routing keeps the heading fixed. Lifting, tilting and stairs are outside the model.

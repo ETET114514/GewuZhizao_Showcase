@@ -2,6 +2,12 @@
 
 [English](README.md) | **中文**
 
+## 2026-12-23 · 门窗识别与复核
+
+![复核面板列出三段阳台外沿、两处推拉门洞宽和一处斜开门转轴端](gw-opening-review.png)
+
+[操作示例、范围与验收](../docs/updates-2026-12-23-openings.zh-CN.md)
+
 ## 2026-12-18 · 房间查漏与家具搬运净距
 
 ![红线从卧室穿过客厅，通向外墙缺口](gw-rooms-check.png)
